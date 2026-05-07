@@ -1,0 +1,4 @@
+interface:
+  display_name: "Japanese Anki Dictionary"
+  short_description: "Generate Japanese-Chinese Anki vocabulary decks"
+  default_prompt: "Use $japanese-anki-dictionary to create a Japanese-Chinese Anki vocabulary deck."

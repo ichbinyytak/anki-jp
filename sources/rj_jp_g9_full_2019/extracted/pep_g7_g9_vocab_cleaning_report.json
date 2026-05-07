@@ -1,0 +1,95 @@
+{
+  "input": "anki-jp/sources/rj_jp_g9_full_2019/extracted/pep_g7_g9_vocab_from_pdf_text.tsv",
+  "outputs": {
+    "tsv": "anki-jp/sources/rj_jp_g9_full_2019/extracted/pep_g7_g9_vocab_cleaned.tsv",
+    "json": "anki-jp/sources/rj_jp_g9_full_2019/extracted/pep_g7_g9_vocab_cleaned.json"
+  },
+  "entryCount": 1383,
+  "blankWordCount": 0,
+  "blankKanjiCount": 312,
+  "blankMeaningCount": 0,
+  "relatedWordCount": 241,
+  "starredCount": 442,
+  "qualityIssueCount": 2,
+  "duplicateWordKanjiLesson": [
+    {
+      "count": 2,
+      "word": "ベル",
+      "kanji": "",
+      "lesson_source": "八-10",
+      "is_related_word": false
+    }
+  ],
+  "partOfSpeechRawCounts": {
+    "名": 753,
+    "形1": 87,
+    "动1自": 75,
+    "动1他": 70,
+    "副": 62,
+    "动2他": 45,
+    "名・动3他": 36,
+    "人名": 34,
+    "形2": 33,
+    "动2自": 28,
+    "名・动3自": 27,
+    "量": 24,
+    "叹": 15,
+    "连": 13,
+    "连体": 11,
+    "地名": 11,
+    "词组": 8,
+    "国名": 6,
+    "名・形2": 5,
+    "名・量": 5,
+    "名・副": 5,
+    "后缀": 4,
+    "机器人名": 3,
+    "动1自他": 2,
+    "副・动3自": 2,
+    "建筑名": 2,
+    "形2・副": 1,
+    "名・动3自他": 1,
+    "动2自他": 1,
+    "动3自": 1,
+    "名・动3他・形2": 1,
+    "前缀": 1,
+    "动3自他": 1,
+    "副・形2": 1,
+    "站名": 1,
+    "寺名": 1,
+    "鸟名": 1,
+    "浴池名": 1,
+    "书名": 1,
+    "狗名": 1,
+    "餐厅名": 1,
+    "猫名": 1,
+    "学校名": 1
+  },
+  "gradeCounts": {
+    "七": 581,
+    "九": 399,
+    "八": 403
+  },
+  "qualityIssues": [
+    {
+      "entry_index": 1123,
+      "word": "ベル",
+      "kanji": "",
+      "lesson_source": "八-10",
+      "issues": [
+        "same_word_kanji_lesson"
+      ],
+      "raw_entry": "ベル① (名) 铃 八 -10"
+    },
+    {
+      "entry_index": 1372,
+      "word": "ベル",
+      "kanji": "",
+      "lesson_source": "八-10",
+      "issues": [
+        "same_word_kanji_lesson"
+      ],
+      "raw_entry": "ベル① 贝尔 ( 人名 ) 八 -10"
+    }
+  ]
+}
