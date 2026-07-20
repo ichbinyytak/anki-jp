@@ -1,0 +1,19 @@
+{
+  "entryCount": 598,
+  "blankWordCount": 0,
+  "blankPitchCount": 5,
+  "blankKanjiCount": 88,
+  "blankMeaningCount": 0,
+  "qualityIssueCount": 0,
+  "lessonCounts": {
+    "选必1-6": 91,
+    "选必1-3": 87,
+    "选必1-4": 81,
+    "选必1-7": 74,
+    "选必1-2": 73,
+    "选必1-8": 70,
+    "选必1-1": 64,
+    "选必1-5": 58
+  },
+  "qualityIssues": []
+}

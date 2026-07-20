@@ -1,0 +1,15 @@
+{
+  "entryCount": 319,
+  "blankWordCount": 0,
+  "blankPitchCount": 2,
+  "blankKanjiCount": 61,
+  "blankMeaningCount": 0,
+  "qualityIssueCount": 0,
+  "lessonCounts": {
+    "必修1-3": 82,
+    "必修1-2": 81,
+    "必修1-1": 79,
+    "必修1-4": 77
+  },
+  "qualityIssues": []
+}
